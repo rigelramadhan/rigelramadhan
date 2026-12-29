@@ -31,8 +31,8 @@ data class CharacterSheet(
     val role: String = "Software Engineer @ Traveloka",
     val spawnPoint: String = "South Tangerang, Indonesia 🇮🇩",
     val achievement: String = "Google Certified Associate Android Developer",
-    val mainBuild: List<String> = listOf("Kotlin", "Android", "Jetpack Compose", "Clean Architecture"),
-    val sideQuests: List<String> = listOf("Godot Engine & Indie Game Dev", "Gemini AI Apps", "Backend APIs (Ktor / Java)"),
+    val mainBuild: List<String> = listOf("Kotlin", "Android", "Jetpack Compose"),
+    val sideQuests: List<String> = listOf("Godot Engine & Indie Game Dev"),
     val passiveBuff: String = "Ships clean architecture that survives the next major patch"
 )
 ```
