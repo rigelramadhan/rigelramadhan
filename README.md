@@ -39,43 +39,6 @@ data class CharacterSheet(
 
 ---
 
-### Quest Log
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><strong>AI QUEST</strong></sub><br/>
-      <a href="https://github.com/rigelramadhan/CarServe"><strong>CarServe</strong></a><br/>
-      AI-assisted car diagnostics & maintenance advisor powered by the <strong>Gemini API</strong>, complete with structured PDF inspection reports.<br/><br/>
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>Hilt</code> <code>Gemini AI</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub><strong>AI QUEST</strong></sub><br/>
-      <a href="https://github.com/rigelramadhan/AutoLingo"><strong>AutoLingo</strong></a><br/>
-      Adaptive language-learning trainer that dynamically crafts practice exercises on Android with <strong>Gemini AI</strong>.<br/><br/>
-      <code>Kotlin</code> <code>Android</code> <code>Gemini AI</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><strong>ARCHITECTURE CRAFT</strong></sub><br/>
-      <a href="https://github.com/rigelramadhan/Mooviku"><strong>Mooviku</strong></a> / <a href="https://github.com/rigelramadhan/Moovico"><strong>Moovico</strong></a><br/>
-      Movie discovery apps powered by TMDB API — exploring Clean Architecture, reactive streams, and Jetpack Compose migration.<br/><br/>
-      <code>Kotlin</code> <code>Clean Architecture</code> <code>Dagger 2</code> <code>Coroutines</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub><strong>CO-OP CAPSTONE</strong></sub><br/>
-      <a href="https://github.com/rigelramadhan/BahanbaKu"><strong>BahanbaKu</strong></a><br/>
-      <strong>Bangkit Academy Capstone</strong> — snap a dish to unlock its recipe and track down the best-priced ingredients.<br/><br/>
-      <code>Kotlin</code> <code>Android</code> <code>Capstone</code>
-    </td>
-  </tr>
-</table>
-
-> **Workshop & Side Quests:** Tinkering with game-engine internals ([`GodotGrin`](https://github.com/rigelramadhan/GodotGrin)), backend services ([`Portfolio-API`](https://github.com/rigelramadhan/Portfolio-API) in Java, [`haltar-api`](https://github.com/rigelramadhan/haltar-api) in Ktor), and utility scripts ([`NearbyPlaces_CSV_Python`](https://github.com/rigelramadhan/NearbyPlaces_CSV_Python)).
-
----
-
 ### Loadout & Skill Tree
 
 <div align="center">
